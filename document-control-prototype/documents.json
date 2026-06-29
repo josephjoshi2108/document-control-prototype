@@ -1,0 +1,27 @@
+[
+  {
+    "document_id": "DOC001",
+    "title": "Quality Manual",
+    "author": "Joseph Joshi",
+    "current_version": "2.0",
+    "approval_status": "Approved",
+    "created_date": "2026-06-29",
+    "last_updated": "2026-06-29",
+    "versions": [
+      {
+        "version": "1.0",
+        "change_summary": "Initial draft of the quality manual",
+        "updated_by": "Joseph Joshi",
+        "updated_date": "2026-06-29",
+        "status": "Draft"
+      },
+      {
+        "version": "2.0",
+        "change_summary": "Updated quality manual with document approval workflow",
+        "updated_by": "Joseph Joshi",
+        "updated_date": "2026-06-29",
+        "status": "Approved"
+      }
+    ]
+  }
+]
